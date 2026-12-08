@@ -1,0 +1,22 @@
+{
+  "command": "train",
+  "arguments": {
+    "market": "data/market.parquet",
+    "pit_facts": "data/pit_facts.parquet",
+    "output": "artifacts/models/pit_film",
+    "feature_profile": "a_share_factors",
+    "target_profile": "causal_rank",
+    "horizons": "1,2",
+    "model": "film_tower",
+    "tower_widths": "5,5",
+    "objective": "rank_ic",
+    "universe_policy": "a_share",
+    "liquidity_weighting": true,
+    "sequence_length": 60,
+    "horizon": 1,
+    "epochs": 20,
+    "batch_size": 512,
+    "device": "cpu",
+    "seed": 42
+  }
+}
